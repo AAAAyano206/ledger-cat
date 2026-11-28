@@ -1,0 +1,38 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ledger-cat"
+version = "0.1.0"
+description = "支付宝 / 微信 / 通用账单导入，自动分类，月度报表和单文件 HTML 图表 🐾"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "ayano" }]
+keywords = ["ledger", "expense", "budget", "cli", "finance", "sqlite"]
+classifiers = [
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8"]
+
+[project.scripts]
+ledger = "ledgercat.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/AAAAyano206/ledger-cat"
+Repository = "https://github.com/AAAAyano206/ledger-cat"
+Issues = "https://github.com/AAAAyano206/ledger-cat/issues"
+
+[tool.hatch.build.targets.wheel]
+packages = ["ledgercat"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
