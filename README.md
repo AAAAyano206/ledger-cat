@@ -1,5 +1,8 @@
 # ledger-cat 🐾
 
+
+[![test](https://github.com/AAAAyano206/ledger-cat/actions/workflows/test.yml/badge.svg)](https://github.com/AAAAyano206/ledger-cat/actions/workflows/test.yml)
+[![release](https://github.com/AAAAyano206/ledger-cat/actions/workflows/release.yml/badge.svg)](https://github.com/AAAAyano206/ledger-cat/actions/workflows/release.yml)
 把支付宝 / 微信 / 通用 CSV 账单喂给一只记账猫：自动分类、月度报表、单文件 HTML 图表、预算提醒。
 
 纯标准库（Python 3.9+），账本存在本地 SQLite，**不联网、不上传**。
@@ -15,6 +18,14 @@
   购物    ██████░░░░░░░░░░░░   11.6%  ¥1,738.97  13 笔
   餐饮    ████░░░░░░░░░░░░░░    8.1%  ¥1,212.08  7 笔
   …
+```
+
+## 用法
+
+```bash
+ledger import 账单.csv            # 支付宝/微信/通用 CSV 自动识别
+ledger report --month 2026-11     # 终端月报
+ledger html -o report.html        # 单文件 HTML 图表
 ```
 
 ## 安装
